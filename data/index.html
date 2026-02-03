@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OffGrid Chat - Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-body">
+  <div class="login-container">
+    <div class="login-card">
+      <h1 class="app-title">OFFGRID CHAT</h1>
+      <p class="app-subtitle">Comunicação segura e offline</p>
+      
+      <form class="login-form" onsubmit="event.preventDefault(); login();">
+        <div class="input-group">
+          <label for="mac">ID do dispositivo (MAC)</label>
+          <input type="text" id="mac" value="F0:24:F9:59:B3:88" required>
+        </div>
+        
+        <div class="input-group">
+          <label for="password">Senha</label>
+          <input type="password" id="password" placeholder="Digite sua senha" required>
+        </div>
+        
+        <button type="submit" class="login-btn">ENTRAR NO CHAT</button>
+      </form>
+      
+      <p class="login-footer">
+        Sistema criptografado ponto-a-ponto<br>
+        Funciona sem internet via rede local
+      </p>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>
