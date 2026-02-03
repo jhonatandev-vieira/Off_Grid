@@ -17,7 +17,4 @@ O projeto permite que dois ESP32 troquem mensagens **sem internet**, acessando o
 - ✅ Funciona totalmente **offline**
 - ✅ LED indicador de mensagem recebida
 
----
-
-## 🧠 Arquitetura do Sistema
 
